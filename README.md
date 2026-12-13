@@ -5,9 +5,10 @@ machiavellia — IDX Market Analyst
 
 $ cat focus.txt
 Money Flow  ·  Smart Money / Bad Money  ·  Broker Summary  ·  Foreign Flow
+Equity Research  ·  Consumer Sector  ·  Valuation
 
 $ ls ./flagship
-zenith/  zenith-sb-mcp
+zenith_saas/  zenith-sb-mcp/  simple-trading-academy/
 
 $ ./zenith --status
 ● LIVE — tracking accumulation, distribution & running trade
@@ -15,7 +16,7 @@ $ ./zenith --status
 
 I track where money actually moves in the Indonesian market — not opinions, not noise. Flow first.
 
-I build **Zenith** to do it properly: a money-flow analytics platform for IDX that classifies flow per stock, per broker, per window.
+I build **Zenith** to do it properly: a money-flow analytics platform for IDX that classifies flow per stock, per broker, per window. I publish what the data says through **Simple Trading Academy**, and I am building fundamental equity research on top of the same data discipline — starting with Indonesia's consumer sector.
 
 > A broker code is a channel, not a person. I label the *event* in the window — never the broker forever.
 
@@ -29,15 +30,17 @@ I build **Zenith** to do it properly: a money-flow analytics platform for IDX th
 | **Broker Summary** | Per-stock broker breakdown, window attribution after close | Who is loading, who is exiting |
 | **Running Trade** | Tape per symbol, per date — up to full-day walks | Real prints, not snapshots |
 | **Foreign Flow** | Net foreign buy / sell & IHSG weekly context | Friday close vs prior Friday close |
+| **Equity Research** | Consumer sector fundamentals, financial statements, valuation | Earnings quality vs price |
 
 ### Flagship
 
-**[Zenith](https://github.com/machiavellia-lynn/zenith_saas)** — IDX money flow analytics. SPA with persistent shell, live chart, broker summary, running trade, and EOD summary.
+**[Zenith](https://github.com/machiavellia-lynn/zenith_saas)** — IDX money flow analytics platform. SPA with persistent shell, live chart, broker summary, running trade, sector flow, BSJP/BSJB scanners, and backtests net of fees.
 
-**[zenith-sb-mcp](https://github.com/machiavellia-lynn/zenith-sb-mcp)** — Read-only MCP server for IDX data via Stockbit. Bring your own login. No order placement.
+**[zenith-sb-mcp](https://github.com/machiavellia-lynn/zenith-sb-mcp)** — Read-only MCP server for IDX market data via Stockbit. Institutional-grade market data for AI agents. Bring your own login. No order placement.
 
+**Simple Trading Academy** — Market education and research publication for Indonesian retail investors. Data first, feeling last.
 
-Student at Tamkang University · Creating market education with Simple Trading Academy
+Student at Tamkang University, Computer Science & Information Engineering · Building toward equity research
 
 ### Stack
 
